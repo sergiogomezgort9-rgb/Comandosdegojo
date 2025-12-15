@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gojo Bot • Comandos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🤖 Gojo Bot</h1>
+  <p>Lista oficial de comandos</p>
+</header>
+
+<nav>
+  <button onclick="show('general')">📌 General</button>
+  <button onclick="show('admin')">🛡 Admin</button>
+  <button onclick="show('juegos')">🎮 Juegos</button>
+  <button onclick="show('nsfw')">🔞 NSFW</button>
+</nav>
+
+<main>
+  <section id="general" class="box active"></section>
+  <section id="admin" class="box"></section>
+  <section id="juegos" class="box"></section>
+  <section id="nsfw" class="box"></section>
+</main>
+
+<footer>
+  <p>© Gojo Bot • Canal oficial</p>
+</footer>
+
+<script src="commands.js"></script>
+<script>
+  function show(id) {
+    document.querySelectorAll('.box').forEach(b => b.classList.remove('active'))
+    document.getElementById(id).classList.add('active')
+  }
+</script>
+
+</body>
+</html>
